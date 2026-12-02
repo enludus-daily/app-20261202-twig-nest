@@ -183,6 +183,9 @@ enum PieceArt {
 
 /// 木と巣の絵（Canvas 1 枚。状態が変わったときだけ描き直す）
 struct NestCanvas: View {
+    /// UI テスト（-uiTestFresh）では空の若葉と花を描かない（描画を軽くして「押せない」のゆらぎを減らす。11/26 の学び）
+    nonisolated(unsafe) static var simple = false
+
     let nest: Nest
     let bloom: Int
     /// 最後の材料を描かない（落ちる動きを上に重ねるため）
@@ -219,6 +222,7 @@ struct NestCanvas: View {
     static func drawSky(_ ctx: inout GraphicsContext, size: CGSize, seed: Int) {
         let rect = CGRect(origin: .zero, size: size)
         ctx.fill(Path(rect), with: .linearGradient(Gradient(colors: [Theme.skyTop, Theme.skyBottom]), startPoint: .zero, endPoint: CGPoint(x: 0, y: size.height)))
+        if simple { return }
         // 遠くの若葉のかたまり
         var r = SeededRandom(seed: UInt64(seed + 11))
         for i in 0..<14 {
@@ -264,6 +268,7 @@ struct NestCanvas: View {
             rim.move(to: m.pt(tree.cx, tree.base - 0.1))
             rim.addLine(to: m.pt(endX, endY - 0.1))
             ctx.stroke(rim, with: .color(Theme.barkSoft.opacity(0.8)), style: StrokeStyle(lineWidth: max(1, m.s * 0.3), lineCap: .round))
+            if simple { continue }
             // 枝先の若葉と花
             let tip = m.pt(endX + side * 4.5, endY + 3.5 * slope + 0.5)
             for k in 0..<5 {

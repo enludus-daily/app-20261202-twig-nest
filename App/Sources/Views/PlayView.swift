@@ -15,6 +15,7 @@ struct PlayView: View {
                     }
                     VStack(spacing: 12) {
                         ForecastPanel()
+                        RemainingList()
                         Spacer(minLength: 0)
                         controls
                     }
@@ -477,5 +478,36 @@ struct ForecastRow: View {
 
     private func word(_ i: Int) -> String {
         [tr("おだやか", "calm"), tr("そよ風", "breezy"), tr("強風", "gale")][forecast.wind[i].rawValue]
+    }
+}
+
+/// 広い画面：今日このあと落とす材料と、その性質
+struct RemainingList: View {
+    @Environment(AppModel.self) private var model
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(trf("今日の材料（のこり %d）", "Today's materials (%d left)", model.run.remaining.count))
+                .font(Theme.head(16)).foregroundStyle(Theme.ink)
+            ForEach(Array(model.run.bag.enumerated()), id: \.offset) { i, k in
+                HStack(spacing: 10) {
+                    KindIcon(kind: k).frame(width: 40, height: 24)
+                    VStack(alignment: .leading, spacing: 0) {
+                        Text(k.name).font(Theme.head(14)).foregroundStyle(Theme.ink)
+                        Text(k.trait).font(Theme.body(12)).foregroundStyle(Theme.inkSoft).lineLimit(1).minimumScaleFactor(0.8)
+                    }
+                    Spacer(minLength: 0)
+                    if i < model.run.index {
+                        Image(systemName: "checkmark.circle.fill").foregroundStyle(Theme.leaf)
+                    } else if i == model.run.index && model.run.phase == .building {
+                        Image(systemName: "arrow.left.circle.fill").foregroundStyle(Theme.leafDeep)
+                    }
+                }
+                .padding(.vertical, 3)
+                .padding(.horizontal, 8)
+                .background(RoundedRectangle(cornerRadius: Theme.radiusS).fill(i == model.run.index && model.run.phase == .building ? Theme.leafSoft : Color.white.opacity(0.6)))
+                .opacity(i < model.run.index ? 0.55 : 1)
+            }
+        }
     }
 }

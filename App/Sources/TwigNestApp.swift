@@ -125,6 +125,7 @@ enum Launch {
         if isFreshUITest {
             // シートの出入りの動きを止める（閉じかけのシートの下で、主なボタンが「押せない」と判定されないように）
             UIView.setAnimationsEnabled(false)
+            NestCanvas.simple = true
             let model = AppModel(persists: false, now: stageDate())
             model.soundOn = false
             model.calm = true

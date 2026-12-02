@@ -69,9 +69,23 @@ struct ResultSheet: View {
         let bird = s?.birdID.map { Bird.all[$0] }
         SheetFrame(title: s?.hatched == true ? tr("ひなが生まれた！", "A chick hatched!") : tr("巣立ちならず", "No chick this time")) {
             if let s {
+                // 組み上げた巣（孵ったらひな、届かなかったら嵐の夜）
+                ZStack(alignment: .bottomTrailing) {
+                    NestCanvas(nest: model.run.nest, bloom: model.run.tree.bloom, showEgg: s.hatched, hatched: s.hatched, topY: 40)
+                    if !s.hatched {
+                        NightOverlay(stage: .storm, rain: .heavy, animate: false)
+                    }
+                    if let bird {
+                        BirdBadge(bird: bird).frame(width: 110, height: 96)
+                            .background(Circle().fill(Theme.leafPaper.opacity(0.92)).frame(width: 118, height: 118))
+                            .padding(10)
+                    }
+                }
+                .frame(height: 230)
+                .clipShape(LeafShape(tip: 0.3))
+                .accessibilityHidden(true)
                 VStack(spacing: 10) {
                     if let bird {
-                        BirdBadge(bird: bird).frame(width: 170, height: 150)
                         Text(bird.name).font(Theme.title(30)).foregroundStyle(Theme.ink)
                         if s.newBird {
                             Text(tr("図鑑に新しく載った", "New in your chick book"))
@@ -81,8 +95,6 @@ struct ResultSheet: View {
                         }
                         Text(trf("ヒント：%@", "Hint: %@", bird.hint)).font(Theme.body(14)).foregroundStyle(Theme.inkSoft)
                     } else {
-                        Image(systemName: "cloud.bolt.rain.fill").font(.system(size: 56, weight: .bold)).foregroundStyle(Theme.nightBottom)
-                            .frame(height: 120)
                         Text(trf("%d 夜を越えた。あと %d 夜", "Survived %d nights. %d to go", s.nights, max(0, 5 - s.nights)))
                             .font(Theme.title(22)).foregroundStyle(Theme.ink)
                         Text(tr("器が浅いと、風の夜に卵が転がる。曲がった小枝を股に掛けて、縁を高く。",

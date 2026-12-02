@@ -13,6 +13,7 @@ struct HomeView: View {
                     VStack(spacing: 14) {
                         header
                         info
+                        birdStrip
                         Spacer(minLength: 0)
                         buttons
                     }
@@ -87,6 +88,20 @@ struct HomeView: View {
                 stat(icon: "bird.fill", value: "\(model.save.birds.keys.count)/\(model.pro ? Bird.all.count : Bird.freeCount)",
                      label: tr("見つけたひな", "chicks found"), tint: Theme.leafDeep)
                 stat(icon: "checkmark.seal.fill", value: todayMark, label: tr("今日の結果", "today"), tint: Theme.gold)
+            }
+        }
+    }
+
+    /// 広い画面：図鑑の 12 羽（見つけた鳥は色つき）
+    private var birdStrip: some View {
+        VStack(alignment: .leading, spacing: 6) {
+            Text(tr("ひなの図鑑", "Chick book")).font(Theme.head(16)).foregroundStyle(Theme.ink)
+            LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 4), spacing: 6) {
+                ForEach(Bird.all.prefix(Bird.freeCount)) { b in
+                    BirdBadge(bird: b, known: (model.save.birds[b.id] ?? 0) > 0)
+                        .frame(height: 52)
+                        .background(RoundedRectangle(cornerRadius: Theme.radiusS).fill(Color.white.opacity(0.7)))
+                }
             }
         }
     }

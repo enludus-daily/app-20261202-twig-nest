@@ -650,6 +650,17 @@
         }
       }
     },
+    "今日の材料（のこり %d）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's materials (%d left)"
+          }
+        }
+      }
+    },
     "今日の結果": {
       "extractionState": "manual",
       "localizations": {
