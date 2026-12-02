@@ -276,7 +276,12 @@ enum Demo {
                 await wait(fast ? 0.18 : 0.45)
             case .dusk:
                 model.startNight()
-                while model.night != .dawn && model.night != .none { await wait(0.1) }
+                // 夜の見せ方（約 4 秒）が朝になるまで待つ
+                var waited = 0.0
+                while model.night != .dawn && waited < 8 {
+                    await wait(0.1)
+                    waited += 0.1
+                }
                 await wait(0.8)
             case .morning:
                 model.nextDay()

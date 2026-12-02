@@ -127,13 +127,13 @@ enum Physics {
                 let sup = prof.filter { h[$0.0] > Tree.none }
                 if sup.isEmpty { p.lost = true; return }
                 let y = sup.map { h[$0.0] - $0.1 }.max() ?? 0
-                let cont = sup.filter { h[$0.0] - $0.1 >= y - 1.0 }.map(\.0)
+                let cont = sup.filter { h[$0.0] - $0.1 >= y - 1.0 }.map { $0.0 }
                 let left = cont.contains { Double($0) + 0.5 <= x + 0.6 }
                 let right = cont.contains { Double($0) + 0.5 >= x - 0.6 }
                 if left && right {
                     p.x = x
                     p.y = y
-                    p.cols = prof.map(\.0)
+                    p.cols = prof.map { $0.0 }
                     for (c, dy) in prof {
                         p.bottom[c] = y + dy
                         p.top[c] = y + dy + kind.thick
@@ -332,7 +332,7 @@ struct Nest: Codable, Equatable, Sendable {
     func strength() -> Int {
         let hs = holds()
         guard !hs.isEmpty else { return 0 }
-        let avg = hs.map(\.hold).reduce(0, +) / Double(hs.count)
+        let avg = hs.map { $0.hold }.reduce(0, +) / Double(hs.count)
         return Int((avg / 0.95 * 100).rounded())
     }
 
@@ -355,7 +355,7 @@ struct Nest: Codable, Equatable, Sendable {
         }
         let removed = removedIdx.map { pieces[$0] }
         let gone = Set(removedIdx)
-        pieces = pieces.enumerated().filter { !gone.contains($0.offset) }.map(\.element)
+        pieces = pieces.enumerated().filter { !gone.contains($0.offset) }.map { $0.element }
         rebuild()
         egg = cup().col
         let result = cup()

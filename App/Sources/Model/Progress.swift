@@ -66,8 +66,9 @@ struct RunState: Codable, Equatable, Sendable {
         var calm = false
         if case .calm = kind { calm = true }
         forecast = Forecast(seed: seed, calm: calm)
-        proPool = pro && !isDaily
-        bag = Bag.make(seed: seed, day: 0, pro: proPool)
+        let usePro = pro && !isDaily
+        proPool = usePro
+        bag = Bag.make(seed: seed, day: 0, pro: usePro)
         cursorX = info.shape.cx
         nightRng = SeededRandom(seed: seed &* 99 &+ 1)
     }
@@ -233,7 +234,7 @@ enum Solver {
 
     static func score(_ n: Nest) -> Double {
         let d = n.cup().depth
-        let hs = n.holds().map(\.hold).reduce(0, +)
+        let hs = n.holds().map { $0.hold }.reduce(0, +)
         return 4.0 * min(d, 9) + hs * 0.5 + 0.5 * min(n.softness(), 5)
     }
 

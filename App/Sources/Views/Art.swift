@@ -10,12 +10,16 @@ struct WorldMap {
 
     init(size: CGSize, topY: Double) {
         self.size = size
-        yBottom = 2
-        yTop = max(46, topY)
+        let top = max(46, topY)
         let sx = size.width / 60
-        let sy = size.height / CGFloat(yTop - yBottom)
-        s = min(sx, sy)
-        ox = (size.width - 60 * s) / 2
+        let sy = size.height / CGFloat(top - 2)
+        let scale = min(sx, sy)
+        s = scale
+        ox = (size.width - 60 * scale) / 2
+        // 縦に余る画面（ふつうの iPhone）では、余りの 4 割を下（幹）に回して、巣を画面の真ん中寄りにする
+        let extra = Double(size.height / scale) - (top - 2)
+        yBottom = 2 - max(0, extra) * 0.4
+        yTop = top
     }
 
     func pt(_ x: Double, _ y: Double) -> CGPoint {
