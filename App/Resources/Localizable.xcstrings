@@ -364,6 +364,17 @@
         }
       }
     },
+    "なぞると小鳥が動く。うすい影が止まる場所。「落とす」で置く": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide to move the bird. The faint shadow is where it lands. Tap Drop"
+          }
+        }
+      }
+    },
     "のんびり": {
       "extractionState": "manual",
       "localizations": {
@@ -848,6 +859,17 @@
         }
       }
     },
+    "小枝：股の両方の枝に乗る所で落とすと強い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twig: drop it where it rests on both branches"
+          }
+        }
+      }
+    },
     "小鳥になって、巣を組む": {
       "extractionState": "manual",
       "localizations": {
@@ -998,6 +1020,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "bent twig"
+          }
+        }
+      }
+    },
+    "曲がった小枝：「回す」で傾けて、器の縁に": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bent twig: Turn it, then use it as the cup's rim"
           }
         }
       }
@@ -1178,6 +1211,17 @@
         }
       }
     },
+    "羽：器の真ん中に。上に重ねると飛ばない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Feather: in the middle, then cover it so it won't blow away"
+          }
+        }
+      }
+    },
     "自由に": {
       "extractionState": "manual",
       "localizations": {
@@ -1211,6 +1255,17 @@
         }
       }
     },
+    "苔：小枝の上に落とすと、まわりを留める": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Moss: drop it on twigs to bind them"
+          }
+        }
+      }
+    },
     "落として組んで、5 夜を越えろ": {
       "extractionState": "manual",
       "localizations": {
@@ -1240,6 +1295,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "leaf"
+          }
+        }
+      }
+    },
+    "葉：すべって低い所へ。器の底をふかふかに": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Leaf: it slides down. Line the bottom of the cup"
           }
         }
       }

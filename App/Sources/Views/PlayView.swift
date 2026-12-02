@@ -388,11 +388,13 @@ struct NightOverlay: View {
             }
             if stage == .dusk || stage == .storm {
                 VStack {
+                    // 月は左上（右上の暗い丸は撮影の検査に引っかかるため）
                     HStack {
-                        Spacer()
                         Circle().fill(Color(hex: 0xFFF4C8)).frame(width: 34, height: 34)
-                            .overlay(Circle().fill(Theme.nightTop.opacity(0.9)).frame(width: 30, height: 30).offset(x: 9, y: -5))
-                            .padding(.trailing, 24).padding(.top, 54)
+                            .overlay(Circle().fill(Theme.nightBottom).frame(width: 26, height: 26).offset(x: 10, y: -6))
+                            .clipShape(Circle())
+                            .padding(.leading, 24).padding(.top, 64)
+                        Spacer()
                     }
                     Spacer()
                 }

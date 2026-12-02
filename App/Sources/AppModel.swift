@@ -179,7 +179,24 @@ final class AppModel {
         screen = .home
     }
 
+    /// はじめての 1 日目：材料ごとに次の一歩を案内する
+    func tutorialHint() -> String? {
+        guard !save.tutorialDone, run.day == 0, run.phase == .building, let k = run.current else { return nil }
+        switch k {
+        case .twig: return tr("小枝：股の両方の枝に乗る所で落とすと強い", "Twig: drop it where it rests on both branches")
+        case .curve: return tr("曲がった小枝：「回す」で傾けて、器の縁に", "Bent twig: Turn it, then use it as the cup's rim")
+        case .leaf: return tr("葉：すべって低い所へ。器の底をふかふかに", "Leaf: it slides down. Line the bottom of the cup")
+        case .moss: return tr("苔：小枝の上に落とすと、まわりを留める", "Moss: drop it on twigs to bind them")
+        case .feather: return tr("羽：器の真ん中に。上に重ねると飛ばない", "Feather: in the middle, then cover it so it won't blow away")
+        default: return nil
+        }
+    }
+
     func dayBanner() -> String {
+        if let hint = tutorialHint(), run.index > 0 { return hint }
+        if run.day == 0 && run.nights.isEmpty && !save.tutorialDone {
+            return tr("なぞると小鳥が動く。うすい影が止まる場所。「落とす」で置く", "Slide to move the bird. The faint shadow is where it lands. Tap Drop")
+        }
         if run.day == 0 && run.nights.isEmpty {
             return tr("1 日目：股に小枝を掛けて、卵の器をつくろう", "Day 1: lay twigs across the fork to cup an egg")
         }
@@ -254,7 +271,11 @@ final class AppModel {
             softTick += 1
             SoundBox.shared.play(.rustle, on: soundOn && !still)
         }
+        if !p.lost, let hint = tutorialHint() { banner = hint }
         if run.phase == .dusk {
+            if !save.tutorialDone {
+                save.tutorialDone = true
+            }
             banner = trf("8 個積んだ。今夜は %@", "Eight placed. Tonight: %@", weatherText(run.forecast.wind[run.day], run.forecast.rain[run.day]))
         }
     }
