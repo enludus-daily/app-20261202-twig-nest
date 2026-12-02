@@ -13,10 +13,39 @@ enum MainFlow {
     static let launchArguments: [String] = ["-uiTestFresh"]
 
     /// 1 操作ずつ。各操作のあとに撮る。
+    /// 案内 3 ページ → 今日の木 → 1 日目の 8 個を、左右と回すで置き場所を選んで落とす（Python の試作で、卵が 1 夜目を越える手順）
+    /// → 夜にする → 朝へ → 1 個落とす → ホームへ → 図鑑 → 閉じる → 過去の木 → 閉じる → 設定 → 閉じる
     static let steps: [Step] = [
-        .tap("main.increment"),
-        .tap("main.increment"),
-        .tap("main.reset"),
+        .tap("main.onboardNext"),
+        .tap("main.onboardNext"),
+        .tap("main.onboardStart"),
+        .tap("main.daily"),
+        .tap("main.drop"),
+        .tap("main.drop"),
+        .tap("main.left"),
+        .tap("main.left"),
+        .tap("main.left"),
+        .tap("main.drop"),
+        .tap("main.rotate"),
+        .tap("main.rotate"),
+        .tap("main.drop"),
+        .tap("main.left"),
+        .tap("main.left"),
+        .tap("main.drop"),
+        .tap("main.rotate"),
+        .tap("main.drop"),
+        .tap("main.drop"),
+        .tap("main.drop"),
+        .tap("main.night"),
+        .tap("main.morning"),
+        .tap("main.drop"),
+        .tap("main.quit"),
+        .tap("main.book"),
+        .tap("main.close"),
+        .tap("main.days"),
+        .tap("main.close"),
+        .tap("main.settings"),
+        .tap("main.close"),
     ]
 }
 

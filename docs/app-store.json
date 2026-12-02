@@ -1,21 +1,21 @@
 {
   "_doc": "App Store Connect に API で入れる情報（.github/workflows/asc.yml の metadata が読む）。文字数：name・subtitle 30、keywords 100（カンマ区切り）、promotionalText 170、description 4000。カテゴリの ID は EDUCATION・PRODUCTIVITY・UTILITIES・LIFESTYLE・HEALTH_AND_FITNESS など。審査への提出と App プライバシーの申告は本人が行う。",
   "locale": "ja",
-  "name": "",
-  "subtitle": "",
-  "primaryCategory": "",
-  "secondaryCategory": "",
-  "supportUrl": "https://github.com/enludus-daily/__REPO__/issues",
-  "privacyPolicyUrl": "https://github.com/enludus-daily/__REPO__/blob/main/PRIVACY.md",
-  "keywords": "",
-  "promotionalText": "",
-  "description": "",
-  "whatToTest": "",
+  "name": "こえだの巣：嵐の夜をこえて",
+  "subtitle": "小枝を積んで、5 夜を守る巣づくり",
+  "primaryCategory": "GAMES",
+  "secondaryCategory": "ENTERTAINMENT",
+  "supportUrl": "https://github.com/enludus-daily/app-20261202-twig-nest/issues",
+  "privacyPolicyUrl": "https://github.com/enludus-daily/app-20261202-twig-nest/blob/main/PRIVACY.md",
+  "keywords": "巣,鳥,小鳥,積み上げ,物理,パズル,ひな,図鑑,天気,嵐,小枝,バランス,スタック,まったり,毎日",
+  "promotionalText": "小鳥になって小枝・葉・苔・羽を枝の股に落とし、巣を組む。夜は風と雨。5 夜を越えたら、巣の材料しだいのひなが生まれる。今日の木は、だれでも同じ。",
+  "description": "小鳥になって、春の木の股に巣を組む物理パズルです。\n\n■ 遊び方\n・左右になぞって、材料を枝の上に落とします。小枝は「回す」で傾きを変えられます。うすい影が止まる場所です。\n・1 日に 8 個を積んだら夜。風は外側の材料を飛ばし、雨は葉を流します。\n・朝まで卵が器に残っていれば、次の日。5 夜を越えると、ひなが生まれます。\n\n■ 材料の性質\n・まっすぐの小枝：股に掛けると強い\n・曲がった小枝：器を深くする\n・葉：すべりやすく、ふかふか。雨で流れる\n・苔：くっついて、まわりを留める\n・羽：とてもふかふか。風に弱い\n\n■ 毎日の木\n・日付で木の形・5 夜の天気・材料が決まり、だれでも同じ木に挑めます。強風の夜は 1〜2 回。\n・連続の日数と、ひなの図鑑（12 羽）。苔が多いとメジロ、羽が多いとシジュウカラ…巣の材料でひなが変わります。\n\n■ Pro（買い切り）\n・木 30 本、材料 3 つ（綿毛・木の皮・クモの糸）、ひなの図鑑 30 羽、過去 30 日の木のやり直し、雨と強風のない「のんびり」。\n\nログイン・広告・データの収集はありません。データは端末の中だけです。",
+  "whatToTest": "今日の木で巣をつくる → 8 個落とす → 夜にする → 朝へ、を 5 回。強風の夜に卵が残るか、葉が雨で流れるか、5 夜後のひなの種類（図鑑）を確かめてください。設定から Pro の画面と購入の復元。",
   "en-US": {
-    "name": "",
-    "subtitle": "",
-    "keywords": "",
-    "promotionalText": "",
-    "description": ""
+    "name": "Twig Nest: Stormy Nights",
+    "subtitle": "Stack twigs, save the egg",
+    "keywords": "nest,bird,stacking,physics,puzzle,chick,cozy,weather,storm,twig,balance,daily,collection,spring",
+    "promotionalText": "Be a little bird: drop twigs, leaves, moss and feathers into a spring tree. Nights bring wind and rain. Survive five and a chick hatches.",
+    "description": "A cozy physics puzzle about building a bird's nest in the fork of a spring tree.\n\nHOW TO PLAY\n• Slide left and right and drop each material onto the branches. Turn twigs to tilt them. The faint shadow shows where it lands.\n• Eight pieces a day, then night falls. Wind strips exposed pieces; rain washes leaves away.\n• If the egg is still in the cup by morning, a new day begins. Survive five nights and a chick hatches.\n\nMATERIALS\n• Straight twig: strong when laid across the fork\n• Bent twig: deepens the cup\n• Leaf: slippery and soft, but rain takes it\n• Moss: sticky, holds its neighbours\n• Feather: softest of all, but the wind loves it\n\nTODAY'S TREE\n• The date sets the tree, five nights of weather and your materials — everyone gets the same tree. One or two gales every day.\n• Keep a streak and fill a book of 12 chicks: moss brings a white-eye, feathers a great tit…\n\nPRO (one-time purchase)\n• 30 trees, 3 new materials (thistle down, bark, spider silk), 30 chicks, replay the last 30 days, and a calm mode with no rain or gales.\n\nNo login, no ads, no data collection. Everything stays on your device."
   }
 }

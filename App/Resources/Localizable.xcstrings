@@ -1,42 +1,1443 @@
 {
   "sourceLanguage": "ja",
   "strings": {
+    "%@ で Pro にする": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Get Pro for %@"
+          }
+        }
+      }
+    },
+    "%@ の木": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tree of %@"
+          }
+        }
+      }
+    },
+    "%@ は枝から落ちた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The %@ fell off the branch"
+          }
+        }
+      }
+    },
+    "%d / %d 羽。巣の材料で、生まれるひなが変わる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d of %d found. Materials decide the chick."
+          }
+        }
+      }
+    },
+    "%d 夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d nights"
+          }
+        }
+      }
+    },
+    "%d 夜を越えた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d nights survived"
+          }
+        }
+      }
+    },
+    "%d 夜を越えた。あと %d 夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Survived %d nights. %d to go"
+          }
+        }
+      }
+    },
+    "%d 日目 / 5": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day %d / 5"
+          }
+        }
+      }
+    },
+    "%d 日目の朝。今夜は %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning of day %d. Tonight: %@"
+          }
+        }
+      }
+    },
+    "%d 羽": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "×%d"
+          }
+        }
+      }
+    },
+    "%d夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "N%d"
+          }
+        }
+      }
+    },
+    "1 日 8 個 → 夜 → 朝、を 5 回": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8 pieces → night → morning, five times"
+          }
+        }
+      }
+    },
+    "1 日 8 個を積んだら夜。風は外側の材料を飛ばし、雨は葉を流す。卵が器に残れば朝が来る。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eight pieces a day, then night. Wind strips loose pieces, rain washes leaves away. Keep the egg in the cup until morning."
+          }
+        }
+      }
+    },
+    "1 日目：股に小枝を掛けて、卵の器をつくろう": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Day 1: lay twigs across the fork to cup an egg"
+          }
+        }
+      }
+    },
+    "5 夜の予報": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Five-night forecast"
+          }
+        }
+      }
+    },
+    "5 夜を越えたら、ひなが生まれる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Survive five nights, meet a chick"
+          }
+        }
+      }
+    },
+    "8 個積んだ。今夜は %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eight placed. Tonight: %@"
+          }
+        }
+      }
+    },
+    "Pro を使っています": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro"
+          }
+        }
+      }
+    },
+    "Pro を使っています。ありがとう！": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have Pro. Thank you!"
+          }
+        }
+      }
+    },
+    "Pro を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See Pro"
+          }
+        }
+      }
+    },
+    "いちばんふかふか・風に強い・まわりを強く留める": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Softest, wind-proof, binds tight"
+          }
+        }
+      }
+    },
+    "いちばん長い連続：%d 日": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Longest streak: %d days"
+          }
+        }
+      }
+    },
+    "いまは購入できません。通信を確かめて、あとでもう一度開いてください。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchases aren't available right now. Check your connection and try again later."
+          }
+        }
+      }
+    },
+    "おだやか": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "calm"
+          }
+        }
+      }
+    },
+    "くっつく。まわりを留める": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sticky. Binds its neighbours"
+          }
+        }
+      }
+    },
+    "こえだの巣": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twig Nest"
+          }
+        }
+      }
+    },
+    "こえだの巣 Pro": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twig Nest Pro"
+          }
+        }
+      }
+    },
+    "こえだの巣：%@ の木で %d 夜を越えた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twig Nest: survived %d nights in the %@"
+          }
+        }
+      }
+    },
+    "こえだの巣：%@ の木で 5 夜を越えて、%@ が生まれた 🪺": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Twig Nest: survived five nights in the %@ and hatched a %@ 🪺"
+          }
+        }
+      }
+    },
+    "すべる。ふかふか、雨で流れる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slippery. Soft, but rain washes it"
+          }
+        }
+      }
+    },
+    "そよ風": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "breezy"
+          }
+        }
+      }
+    },
+    "つぎへ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Next"
+          }
+        }
+      }
+    },
+    "どんなひなが生まれるかは、巣の材料しだい。苔が多いとメジロ、羽が多いとシジュウカラ。図鑑は 12 羽。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The chick depends on your materials: moss brings a white-eye, feathers a great tit. Twelve to find."
+          }
+        }
+      }
+    },
+    "のんびり": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calm"
+          }
+        }
+      }
+    },
+    "のんびり（雨なし・強風なし）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calm mode (no rain, no gales)"
+          }
+        }
+      }
+    },
+    "のんびり：雨なし・強風なし": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Calm mode: no rain, no gales"
+          }
+        }
+      }
+    },
     "はじめる": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Start"
+            "value": "Let's build"
           }
         }
       }
     },
-    "リセット": {
+    "ひな %d 羽・巣 %d 回・越えた強風 %d 夜": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reset"
+            "value": "%d chicks · %d nests · %d gales survived"
           }
         }
       }
     },
-    "1 たす": {
+    "ひなが生まれた！": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Add 1"
+            "value": "A chick hatched!"
           }
         }
       }
     },
-    "回数 %lld": {
+    "ひなの図鑑": {
+      "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Count %lld"
+            "value": "Chick book"
+          }
+        }
+      }
+    },
+    "ひなの図鑑 30 羽（＋18）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 chicks (+18)"
+          }
+        }
+      }
+    },
+    "ふかふか": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Softness"
+          }
+        }
+      }
+    },
+    "ふわふわ。いちばんやわらかい": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fluffy. The softest of all"
+          }
+        }
+      }
+    },
+    "ほどよい": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "snug"
+          }
+        }
+      }
+    },
+    "まっすぐ。股に掛けると強い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Straight. Strong across the fork"
+          }
+        }
+      }
+    },
+    "ウメ・トチノキ・ユリノキなど、股の形がちがう木": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plum, horse chestnut, tulip tree and more, each with its own fork"
+          }
+        }
+      }
+    },
+    "オオルリ・アカゲラ・カワセミなど": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Blue-and-white flycatcher, woodpecker, kingfisher…"
+          }
+        }
+      }
+    },
+    "クモの糸": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "spider silk"
+          }
+        }
+      }
+    },
+    "データはこの端末の中だけ。集めない・送らない。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your data stays on this device. Nothing is collected or sent."
+          }
+        }
+      }
+    },
+    "ヒント：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hint: %@"
+          }
+        }
+      }
+    },
+    "ホームへ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Home"
+          }
+        }
+      }
+    },
+    "・": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", "
+          }
+        }
+      }
+    },
+    "・大雨": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", downpour"
+          }
+        }
+      }
+    },
+    "・小雨": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", drizzle"
+          }
+        }
+      }
+    },
+    "一度の購入で、ずっと。今日の木は無料のまま。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "One purchase, forever. Today's tree stays free."
+          }
+        }
+      }
+    },
+    "今夜は %@。器の深さは足りている？": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tonight: %@. Is the cup deep enough?"
+          }
+        }
+      }
+    },
+    "今日の木": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Today's tree"
+          }
+        }
+      }
+    },
+    "今日の木でもう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build today's tree again"
+          }
+        }
+      }
+    },
+    "今日の木で巣をつくる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Build on today's tree"
+          }
+        }
+      }
+    },
+    "今日の結果": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "today"
+          }
+        }
+      }
+    },
+    "共有": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Share"
+          }
+        }
+      }
+    },
+    "卵が器から転がり出た…親鳥がくわえて別の木へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The egg rolled out… the parent carries it to another tree"
+          }
+        }
+      }
+    },
+    "卵は無事！ %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The egg is safe! %@"
+          }
+        }
+      }
+    },
+    "右へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Right"
+          }
+        }
+      }
+    },
+    "器": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cup"
+          }
+        }
+      }
+    },
+    "器が浅いと、風の夜に卵が転がる。曲がった小枝を股に掛けて、縁を高く。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A shallow cup lets the egg roll out on windy nights. Hook bent twigs across the fork to raise the rim."
+          }
+        }
+      }
+    },
+    "器の深さ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cup depth"
+          }
+        }
+      }
+    },
+    "器の深さの黒い線が、今夜の目安。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The black mark on Cup depth is tonight's target."
+          }
+        }
+      }
+    },
+    "回す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn"
+          }
+        }
+      }
+    },
+    "図鑑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chicks"
+          }
+        }
+      }
+    },
+    "図鑑に新しく載った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New in your chick book"
+          }
+        }
+      }
+    },
+    "夜にする": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Let night fall"
+          }
+        }
+      }
+    },
+    "夜は風と雨がくる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nights bring wind and rain"
+          }
+        }
+      }
+    },
+    "夜：上や外側の材料ほど風で飛ぶ。上に重ねた材料と苔が留める。雨は葉を流す。最後に卵が器に残っていれば朝。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Night: exposed pieces blow away; pieces on top and moss hold them down. Rain washes leaves. If the egg stays in the cup, morning comes."
+          }
+        }
+      }
+    },
+    "孵った": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "hatched"
+          }
+        }
+      }
+    },
+    "小枝": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "twig"
+          }
+        }
+      }
+    },
+    "小鳥になって、巣を組む": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Be the bird. Build the nest."
+          }
+        }
+      }
+    },
+    "巣はびくともしない": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not a twig moved"
+          }
+        }
+      }
+    },
+    "巣立ちならず": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No chick this time"
+          }
+        }
+      }
+    },
+    "左へ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Left"
+          }
+        }
+      }
+    },
+    "左右になぞって、小枝・葉・苔・羽を枝の股に落とす。曲がった小枝を股に掛けると、器が深くなる。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide left and right, then drop twigs, leaves, moss and feathers into the fork. Bent twigs across the fork make a deeper cup."
+          }
+        }
+      }
+    },
+    "平たく重い。風に強い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Flat and heavy. Wind-proof"
+          }
+        }
+      }
+    },
+    "平ら": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "flat"
+          }
+        }
+      }
+    },
+    "強さ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sturdy"
+          }
+        }
+      }
+    },
+    "強風": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "gale"
+          }
+        }
+      }
+    },
+    "強風 %d 夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d gale nights"
+          }
+        }
+      }
+    },
+    "強風と大雨の夜…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A night of gales and rain…"
+          }
+        }
+      }
+    },
+    "承認を待っています。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Waiting for approval."
+          }
+        }
+      }
+    },
+    "振動": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haptics"
+          }
+        }
+      }
+    },
+    "曲がった小枝": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bent twig"
+          }
+        }
+      }
+    },
+    "曲がっている。器を深くする": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bent. Deepens the cup"
+          }
+        }
+      }
+    },
+    "朝へ（材料が 8 個とどく）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Morning (8 new materials)"
+          }
+        }
+      }
+    },
+    "木 30 本（＋18）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "30 trees (+18)"
+          }
+        }
+      }
+    },
+    "木の上をなぞるか ← → で動かし、「回す」で小枝の傾きを変えて「落とす」。うすい影が止まる場所。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Slide on the tree or tap ← → to move, Turn to tilt twigs, then Drop. The faint shadow shows where it lands."
+          }
+        }
+      }
+    },
+    "木の皮": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "bark"
+          }
+        }
+      }
+    },
+    "材料 3 つ：綿毛・木の皮・クモの糸": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "3 materials: down, bark, spider silk"
+          }
+        }
+      }
+    },
+    "毎日、木と天気が変わる。Pro なら過去 30 日の木にもう一度挑める。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Every day brings a new tree and weather. Pro lets you replay the last 30 days."
+          }
+        }
+      }
+    },
+    "浅い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "shallow"
+          }
+        }
+      }
+    },
+    "深い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "deep"
+          }
+        }
+      }
+    },
+    "生まれたひなを見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meet the chick"
+          }
+        }
+      }
+    },
+    "細い糸。まわりを強く留める": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fine thread. Binds tightly"
+          }
+        }
+      }
+    },
+    "組むことだけを、気楽に": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Just build, no pressure"
+          }
+        }
+      }
+    },
+    "結果を見る": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "See the result"
+          }
+        }
+      }
+    },
+    "続きから（%d 日目の朝）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Continue (morning of day %d)"
+          }
+        }
+      }
+    },
+    "綿毛": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "thistle down"
+          }
+        }
+      }
+    },
+    "羽": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "feather"
+          }
+        }
+      }
+    },
+    "自由に": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free"
+          }
+        }
+      }
+    },
+    "自由に組む": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Free build"
+          }
+        }
+      }
+    },
+    "苔": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "moss"
+          }
+        }
+      }
+    },
+    "落として組んで、5 夜を越えろ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop, stack, survive five nights"
+          }
+        }
+      }
+    },
+    "落とす": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drop"
+          }
+        }
+      }
+    },
+    "葉": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "leaf"
+          }
+        }
+      }
+    },
+    "見つけたひな": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "chicks found"
+          }
+        }
+      }
+    },
+    "設定": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings"
+          }
+        }
+      }
+    },
+    "読み込み中…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Loading…"
+          }
+        }
+      }
+    },
+    "購入できませんでした。時間をおいて試してください。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The purchase didn't go through. Please try again later."
+          }
+        }
+      }
+    },
+    "購入を復元": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Restore purchases"
+          }
+        }
+      }
+    },
+    "越えた夜": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nights"
+          }
+        }
+      }
+    },
+    "軽い。とてもふかふか、風に弱い": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Light. Very soft, wind takes it"
+          }
+        }
+      }
+    },
+    "連続 %d 日。明日はちがう木と天気。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d-day streak. Tomorrow brings a new tree and weather."
+          }
+        }
+      }
+    },
+    "連続が切れた日の木にも、もう一度": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Go back to the trees you missed"
+          }
+        }
+      }
+    },
+    "連続の日": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "day streak"
+          }
+        }
+      }
+    },
+    "遊び方": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play"
+          }
+        }
+      }
+    },
+    "遊び方と材料": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How to play & materials"
+          }
+        }
+      }
+    },
+    "過去": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past"
+          }
+        }
+      }
+    },
+    "過去 30 日の木をやり直す": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Replay the last 30 days"
+          }
+        }
+      }
+    },
+    "過去の木": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Past trees"
+          }
+        }
+      }
+    },
+    "閉じる": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "雨で葉が %d 枚流れた": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d leaves washed off"
+          }
+        }
+      }
+    },
+    "音": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sound"
+          }
+        }
+      }
+    },
+    "風で %d 個とんだ": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%d blown away"
           }
         }
       }

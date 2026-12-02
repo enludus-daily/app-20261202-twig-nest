@@ -3,15 +3,23 @@
   "products": [
     {
       "type": "NON_CONSUMABLE",
-      "productId": "com.enludus.daily.template.pro",
-      "referenceName": "Pro",
+      "productId": "com.enludus.daily.025.pro",
+      "referenceName": "Twig Nest Pro",
       "price": 480,
       "familySharable": true,
-      "reviewNote": "Pro を買うと、すべての〇〇と詳しい振り返りが使えます。課金の画面は設定 > Pro から開けます。",
+      "reviewNote": "Pro を買うと、木 30 本（＋18）、材料 3 つ（綿毛・木の皮・クモの糸）、ひなの図鑑 30 羽、過去 30 日の木のやり直し、雨と強風のない「のんびり」が使えます。課金の画面は ホーム > 設定 > Pro を見る、または 図鑑・過去の木 の鍵の付いた所から開けます。",
       "reviewScreenshot": "docs/iap/paywall.png",
       "localizations": [
-        {"locale": "ja", "name": "Pro", "description": "すべての〇〇と詳しい振り返り"},
-        {"locale": "en-US", "name": "Pro", "description": "All 〇〇 and detailed reviews"}
+        {
+          "locale": "ja",
+          "name": "こえだの巣 Pro",
+          "description": "木 30・材料 3・図鑑 30・過去 30 日"
+        },
+        {
+          "locale": "en-US",
+          "name": "Twig Nest Pro",
+          "description": "30 trees, 3 materials, 30 chicks, past days"
+        }
       ]
     }
   ]
