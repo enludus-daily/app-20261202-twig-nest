@@ -202,17 +202,17 @@ struct NestMeters: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        let nest = model.run.nest
-        let depth = nest.cup().depth
+        let st = model.stats
+        let depth = st.depth
         let wind = model.run.forecast.wind[min(model.run.day, 4)]
         let need = wind.need + (model.run.forecast.rain[min(model.run.day, 4)] == .heavy ? 0.4 : 0)
         HStack(spacing: 10) {
             meter(tr("器の深さ", "Cup depth"), value: min(depth / 4, 1), mark: min(need * 1.25 / 4, 1),
                   text: model.depthWord(depth), color: depth >= need * 1.25 ? Theme.leaf : Theme.warn, id: "depth")
-            meter(tr("ふかふか", "Softness"), value: min(nest.softness() / 6, 1), mark: nil,
-                  text: String(format: "%.1f", nest.softness()), color: Theme.gold, id: "soft")
-            meter(tr("強さ", "Sturdy"), value: Double(nest.strength()) / 100, mark: nil,
-                  text: "\(nest.strength())", color: Theme.twig, id: "strength")
+            meter(tr("ふかふか", "Softness"), value: min(st.soft / 6, 1), mark: nil,
+                  text: String(format: "%.1f", st.soft), color: Theme.gold, id: "soft")
+            meter(tr("強さ", "Sturdy"), value: Double(st.strength) / 100, mark: nil,
+                  text: "\(st.strength)", color: Theme.twig, id: "strength")
         }
     }
 

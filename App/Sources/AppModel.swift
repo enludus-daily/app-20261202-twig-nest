@@ -55,7 +55,20 @@ final class AppModel {
     var forcePro = false
 
     // 遊び
-    var run = RunState(kind: .free, seed: 1)
+    var run = RunState(kind: .free, seed: 1) {
+        didSet {
+            // 描くたびに計算しないよう、巣が変わったときだけ数え直す（UI テストの「押せない」を減らす。11/26 の学び）
+            let nestChanged = run.nest.h != oldValue.nest.h || run.nest.egg != oldValue.nest.egg || run.day != oldValue.day
+            if nestChanged { refreshStats() }
+            if nestChanged || run.cursorX != oldValue.cursorX || run.angleIndex != oldValue.angleIndex || run.index != oldValue.index || run.phase != oldValue.phase {
+                refreshPreview()
+            }
+        }
+    }
+    /// 器の深さ・ふかふか・強さ（巣が変わったときだけ数える）
+    private(set) var stats = NestStats()
+    /// 落とす前の見込み（影）
+    private(set) var preview: Piece?
     var summary: RunSummary?
     var banner: String?
     var night: NightStage = .none
@@ -250,10 +263,13 @@ final class AppModel {
         SoundBox.shared.play(.rotate, on: soundOn && !still)
     }
 
-    /// 落とす前の見込み
-    var preview: Piece? {
-        guard let k = run.current else { return nil }
-        return run.nest.preview(k, x: run.cursorX, angle: k.rigid ? run.angle : 0)
+    private func refreshPreview() {
+        guard let k = run.current else { preview = nil; return }
+        preview = run.nest.preview(k, x: run.cursorX, angle: k.rigid ? run.angle : 0)
+    }
+
+    private func refreshStats() {
+        stats = NestStats(nest: run.nest)
     }
 
     func drop() {
@@ -469,5 +485,20 @@ extension Nest {
         self.init(tree: tree)
         for p in pieces { drop(p.kind, x: p.x, angle: p.angle) }
         self.egg = egg
+    }
+}
+
+/// 巣の数（画面に出す 3 つの目盛り）
+struct NestStats: Equatable {
+    var depth = 0.0
+    var soft = 0.0
+    var strength = 0
+
+    init() {}
+
+    init(nest: Nest) {
+        depth = nest.cup().depth
+        soft = nest.softness()
+        strength = nest.strength()
     }
 }
