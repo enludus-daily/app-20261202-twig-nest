@@ -249,7 +249,7 @@ struct NestStage: View {
         GeometryReader { geo in
             let run = model.run
             let topY = stageTop(run.nest)
-            let map = WorldMap(size: geo.size, topY: topY)
+            let map = WorldMap(size: geo.size, topY: topY, centerX: run.nest.tree.cx)
             let storm = model.night == .storm
             ZStack {
                 NestCanvas(nest: run.nest, bloom: run.tree.bloom, hideLast: animateLast, ghost: model.preview,

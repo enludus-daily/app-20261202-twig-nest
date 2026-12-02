@@ -52,11 +52,10 @@ private struct SheetFrame<Content: View, Bottom: View>: View {
     }
 }
 
-private extension SheetFrame where Bottom == EmptyView {
-    init(title: String, @ViewBuilder content: () -> Content) {
-        self.title = title
-        self.content = content()
-        self.bottom = EmptyView()
+/// 下に操作がないシートの、下の余白（下の端の安全な余白に地の色を敷く）
+private struct SheetBottomSpacer: View {
+    var body: some View {
+        Theme.leafPaper.frame(height: 8).ignoresSafeArea(edges: .bottom)
     }
 }
 
@@ -157,6 +156,8 @@ struct BookSheet: View {
             LazyVGrid(columns: [GridItem(.adaptive(minimum: 104), spacing: 10)], spacing: 10) {
                 ForEach(Bird.all) { b in cell(b) }
             }
+        } bottom: {
+            SheetBottomSpacer()
         }
     }
 
@@ -192,6 +193,8 @@ struct DaysSheet: View {
                 let key = Days.offset(model.now, days: -back, calendar: model.calendar)
                 row(key)
             }
+        } bottom: {
+            SheetBottomSpacer()
         }
     }
 
@@ -257,6 +260,8 @@ struct SettingsSheet: View {
                         .font(Theme.body(13)).foregroundStyle(Theme.inkSoft)
                 }
             }
+        } bottom: {
+            SheetBottomSpacer()
         }
     }
 }
@@ -292,6 +297,8 @@ struct HowtoSheet: View {
                 .padding(8)
                 .background(RoundedRectangle(cornerRadius: Theme.radiusS).fill(Color.white))
             }
+        } bottom: {
+            SheetBottomSpacer()
         }
     }
 }

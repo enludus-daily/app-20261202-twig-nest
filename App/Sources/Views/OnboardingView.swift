@@ -12,7 +12,7 @@ struct OnboardingView: View {
                 NightOverlay(stage: page == 1 ? .storm : (page == 2 ? .dawn : .none), rain: .light, animate: false)
                 if page == 0 {
                     GeometryReader { g in
-                        let m = WorldMap(size: g.size, topY: 40)
+                        let m = WorldMap(size: g.size, topY: 40, centerX: TreeInfo.all[0].shape.cx)
                         Carry(kind: .curve, angle: 0, s: m.s).position(m.pt(26, 33))
                     }
                 }

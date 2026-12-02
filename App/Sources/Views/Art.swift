@@ -8,14 +8,17 @@ struct WorldMap {
     let s: CGFloat
     let ox: CGFloat
 
-    init(size: CGSize, topY: Double) {
+    /// 見せる幅（世界の 60 のうち、木の股を中心に 44）
+    static let viewWidth: Double = 44
+
+    init(size: CGSize, topY: Double, centerX: Double = 30) {
         self.size = size
         let top = max(46, topY)
-        let sx = size.width / 60
+        let sx = size.width / CGFloat(WorldMap.viewWidth)
         let sy = size.height / CGFloat(top - 2)
         let scale = min(sx, sy)
         s = scale
-        ox = (size.width - 60 * scale) / 2
+        ox = size.width / 2 - CGFloat(centerX) * scale
         // 縦に余る画面（ふつうの iPhone）では、余りの 4 割を下（幹）に回して、巣を画面の真ん中寄りにする
         let extra = Double(size.height / scale) - (top - 2)
         yBottom = 2 - max(0, extra) * 0.4
@@ -192,7 +195,7 @@ struct NestCanvas: View {
 
     var body: some View {
         Canvas { ctx, size in
-            let m = WorldMap(size: size, topY: topY)
+            let m = WorldMap(size: size, topY: topY, centerX: nest.tree.cx)
             NestCanvas.drawSky(&ctx, size: size, seed: Int(nest.tree.cx * 7))
             NestCanvas.drawTree(&ctx, map: m, tree: nest.tree, base: nest.base, bloom: bloom)
             let pieces = hideLast ? Array(nest.pieces.dropLast()) : nest.pieces

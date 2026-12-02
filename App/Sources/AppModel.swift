@@ -186,20 +186,17 @@ final class AppModel {
         return trf("%d 日目の朝。今夜は %@", "Morning of day %d. Tonight: %@", run.day + 1, weatherText(run.forecast.wind[run.day], run.forecast.rain[run.day]))
     }
 
-    /// ホームに見せる巣：続きがあればその巣、なければ今日の木に上手な解き手が 1 日目を組んだ見本
+    /// ホームに見せる巣：続きがあればその巣、なければ今日の木に決まった手順で組んだ見本（起動を重くしないよう解き手は使わない）
     @ObservationIgnored private var cachedHome: (key: String, nest: Nest)?
     func homeNest() -> Nest {
         if let c = resumable { return c.nest }
         if let cached = cachedHome, cached.key == today { return cached.nest }
-        var r = todayRun
-        for _ in 0..<Bag.perDay {
-            guard let k = r.current else { break }
-            let c = Solver.smart(r.nest, k)
-            r.setX(c.x)
-            r.angleIndex = angleSteps.firstIndex(of: c.angle) ?? 2
-            r.drop()
-        }
-        var n = r.nest
+        let tree = todayRun.nest.tree
+        var n = Nest(tree: tree)
+        let cx = tree.cx
+        let steps: [(Kind, Double, Int)] = [(.twig, cx, 0), (.curve, cx - 3, 20), (.curve, cx + 3, -20), (.moss, cx, 0),
+                                            (.leaf, cx - 1, 0), (.feather, cx + 1, 0), (.twig, cx - 6, 40), (.twig, cx + 6, -40)]
+        for s in steps { n.drop(s.0, x: s.1, angle: s.2) }
         n.egg = n.cup().col
         cachedHome = (today, n)
         return n
